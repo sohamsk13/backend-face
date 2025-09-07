@@ -4,3 +4,6 @@ face_recognition
 opencv-python
 numpy
 Pillow
+gunicorn
+pymongo
+dnspython
